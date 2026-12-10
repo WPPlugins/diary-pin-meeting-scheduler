@@ -1,0 +1,2049 @@
+# Copyright (C) Contentscape
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Diary Pin 1.7.1\n"
+"Report-Msgid-Bugs-To: hello@contentscape.co.uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: diary-pin-meeting-scheduler\n"
+
+#: includes/class-dipn-admin.php
+msgid "Bookings"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Calendars & teams"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Content"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Form"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Availability"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Emails"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Design"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Help"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "You and the meeting"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Opening the window"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Step 1: choose a time"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Step 2: your details"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Step 3: confirmation"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Messages"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-privacy.php includes/class-dipn-settings.php
+msgid "Name"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-privacy.php
+msgid "Email"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-privacy.php
+msgid "Phone"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-privacy.php includes/class-dipn-settings.php
+msgid "Company"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-privacy.php includes/class-dipn-settings.php
+msgid "Message"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Consent checkbox"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Useful for GDPR. Ask visitors to agree to your privacy policy."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Extra question 1"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Extra question 2"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-mailer.php
+msgid "Colleagues"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Weekly opening hours"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Each day has a morning and an afternoon block. Switch a day, or just one block, on or off, and set the times."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booking rules"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Days off"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Sender"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Meeting updated email"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Sent when you change the time or the meeting link of a booking (you choose each time whether to send it)."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reminder email"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Sent automatically so visitors do not forget. You can also add a meeting link to any booking and send it yourself from the Bookings tab."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email look"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Emails are designed to look clean and modern in every email program, using your logo and the accent colour from the Design tab for buttons."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email to the visitor"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Sent as soon as they book."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email to you"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "So you know the moment someone books."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Cancellations"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Glass style"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Pick a ready-made look, or choose Custom and fine-tune it."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Fine-tune the glass"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "These sliders apply when \"Custom\" is selected. Moving one switches to Custom for you."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Colours"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Shape and size"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "General"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Spam and abuse protection"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Privacy and data"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Diary Pin"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Your logo is ready for emails."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Could not prepare the logo for emails. Please upload a PNG or JPG version instead."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Choose picture"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Use this picture"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Let visitors book a meeting with you in a beautiful glass window."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Preview booking window"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "%1$s %2$s · Built by %3$s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booking cancelled and the visitor was told."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booking deleted."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Test emails sent. Check your inbox (and spam folder)."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "This tab was reset to the defaults."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Emails sent again."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booking updated."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booking updated and the visitor was emailed."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "That time overlaps another booking on the same calendar, so nothing was changed. Choose another time, or tick \"Save even if it overlaps\"."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Please give a name and a valid email address. Nothing was changed."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reminder sent to the visitor."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The reminder could not be sent. See the email problems on the Bookings tab."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Calendar saved. Copy its shortcode below to put a button on any page."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Calendar deleted. Its past bookings are kept."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Team saved. Copy its shortcode below to put a button on any page."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Team deleted."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Please give it a name."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Pick at least one person for the team."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The emails still could not be sent. See the email problems below and check your WordPress email setup."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email problem log cleared."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Today"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Next 7 days"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Upcoming"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Completed"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Next meeting"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Past"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Export all to CSV"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "No bookings here yet"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "When someone books a meeting it will appear here. Add the button to any page with the shortcode [diary_pin], or link to #schedule."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-mailer.php includes/class-dipn-privacy.php
+msgid "When"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Who"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Details"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Booked"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email not sent"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Visitor zone: %s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Colleagues:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Update"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Resend emails"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Cancel this meeting and email the visitor?"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Delete this booking permanently?"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Delete"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-mailer.php
+msgid "Calendar"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "All calendars"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "%d min"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "No days open"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Copied"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Copy"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Give each person or service their own calendar, with their own times and meeting link. Group people into a team, and one button offers the times when anyone on the team is free and gives the booking to whoever is available. Then put the right button on each page."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Calendars"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Main"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Edit hours"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Edit details"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Edit"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Delete this calendar? Visitors can no longer book it. Past bookings are kept."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Add calendar"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Teams"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Delete this team? The calendars and their bookings are kept."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Add team"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Everyone who can manage this plugin sees and edits all calendars and teams. Visitors never see the names of other people unless you put them in the window."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "That calendar no longer exists."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Back"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "New calendar"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Edit %s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "For example: Sarah, or Web design"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Shown to visitors in the window and in emails."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Picture"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Meeting link and details"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Their own Google Meet, Zoom or Teams room. You can paste a whole invite with the meeting ID, passcode and dial-in numbers."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Send notifications to"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Who gets the email when this calendar is booked. Separate several addresses with commas."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Meeting length"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Weekly hours"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "When this person or service can take meetings."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "More options"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Optional. Leave empty to use the main settings."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "One per line: a date (2026-12-25) or a range (2026-12-24 to 2027-01-02)."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Meeting type text"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Window heading"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Window text"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Leave a blank line between paragraphs."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Save calendar"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "That team no longer exists."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "New team"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Team name"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "For example: Marketing team"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Shown to visitors in the window."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Add some calendars first, one for each person or service in the team."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Who is in the team"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Visitors see the times when at least one of them is free. The booking goes to whoever is free and has the fewest upcoming meetings."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Optional. Leave empty to use the first member's texts."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Tip: give everyone in a team the same meeting length, so any of them can take any time shown."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Save team"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Meeting link added"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Uses the calendar link"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "No meeting link yet"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Note:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reminder sent %s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The automatic reminder could not be sent."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Send reminder now"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Update booking"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Close"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Meeting"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Date and time"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Assigned to"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Paste a link, or a whole Teams / Zoom / Meet invite with the meeting ID, passcode and dial-in numbers."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Visitor"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Their message"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Colleagues invited"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "email, email"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Private note"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Only you can see this. It is never emailed."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email the visitor if the time or the meeting link changed"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Save even if the time overlaps another booking"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Some emails could not be sent"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Recent email errors"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Clear this list"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Tip: install an SMTP plugin and use a From address on your own domain."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Send me a test email"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Save first so the test uses your latest wording."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reset every setting on this tab to the defaults?"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reset this tab"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Your site looks like it is behind a CDN or proxy."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Choose it under \"Where to read the visitor address from\". Until then the booking limits may count every visitor as one person."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "From your site"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Suggestions"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "We would like to talk about a new website."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Preview your emails"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "This is exactly what your visitors and you will receive, using the settings you last saved."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Visitor confirmation"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Your notification"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Reminder"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Meeting updated"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Cancellation"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Email preview"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Always on"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Use %s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Day"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Open"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Morning"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Afternoon"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "from"
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "to"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Changes show here straight away. Use \"Preview booking window\" at the top to try the real thing."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Heads up: text could be hard to read over some page backgrounds (worst case contrast %s:1, aim for 4.5:1). Make the tint stronger, or test over your busiest page."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Heads up: the button text is hard to read on the accent colour (contrast %s:1, aim for 4.5:1)."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Choose a time"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "A short, friendly introduction call."
+msgstr ""
+
+#: includes/class-dipn-admin.php includes/class-dipn-settings.php
+msgid "Next"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Hello! I would like to..."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Questions, bugs or ideas?"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Found a bug, need a hand, or want a feature added? We would love to hear from you."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The button opens your email program with your Diary Pin, WordPress and PHP versions filled in, which helps us answer faster. For bugs, tell us what you did and what you expected to happen."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Show the booking window"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "1. Shortcode"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Paste this into any page, post or widget to show a button:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "With your own text and style:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "For a particular person, service or team, add its name. You will find the exact shortcode to copy on the Calendars & teams tab:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "2. Any link or button"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Point it to"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "or"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "or add the calendar or team name:"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "This works in menus and in any page builder."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "3. A CSS class"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Add the class"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "to any element."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "4. A developer call"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The visitor and you both get an email the moment a meeting is booked, with a calendar file attached."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "The same meeting link (for example a permanent Google Meet or Zoom room) is sent to everyone. Set it on the Content tab."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Visitors see times in their own time zone. Your opening hours are in the time zone you choose on the Availability tab."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Emails are sent by WordPress. For reliable delivery use an SMTP plugin and a From address on your own domain."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "If you use a caching plugin, no special setup is needed. Times are loaded live and are never cached."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "Copy of %s"
+msgstr ""
+
+#: includes/class-dipn-admin.php
+msgid "%d upcoming booking is saved, but its confirmation email did not go out. The visitor may not know their meeting details."
+msgid_plural "%d upcoming bookings are saved, but their confirmation emails did not go out. The visitors may not know their meeting details."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dipn-frontend.php
+msgid "Previous month"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Next month"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "unavailable"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Available times"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Preview only: nothing is booked or emailed."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Diary Pin: there is no calendar or team called \"%s\"."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Your meeting has been cancelled."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "We could not find that meeting."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "This meeting has already been cancelled."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "This meeting has already taken place."
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Cancel meeting"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Cancel this meeting?"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Yes, cancel meeting"
+msgstr ""
+
+#: includes/class-dipn-frontend.php
+msgid "Back to the website"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "to be confirmed"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "WordPress could not send the email."
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Meeting reminder: {name}, {date_host} at {time_host}"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "A meeting is coming up"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "You have a meeting with {name} coming up. The details are below."
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Length"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "%s minutes"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "With"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Joining details"
+msgstr ""
+
+#: includes/class-dipn-mailer.php includes/class-dipn-settings.php
+msgid "Join link"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "We will send the link separately."
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Also invited"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Join meeting"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Add to Google Calendar"
+msgstr ""
+
+#: includes/class-dipn-mailer.php includes/class-dipn-settings.php
+msgid "Apple / Outlook (.ics)"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Need to cancel?"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Cancel this meeting"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Visitor's time"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Reply to %s"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Open bookings"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Was scheduled for"
+msgstr ""
+
+#: includes/class-dipn-mailer.php
+msgid "Book another time"
+msgstr ""
+
+#: includes/class-dipn-privacy.php
+msgid "Meeting bookings"
+msgstr ""
+
+#: includes/class-dipn-privacy.php
+msgid "When you book a meeting we collect the details you enter (such as your name, email address and any message), the time you chose and your time zone. We use them to arrange the meeting and email you a confirmation. Bookings are stored on this website and are not shared with anyone else."
+msgstr ""
+
+#: includes/class-dipn-privacy.php
+msgid "Diary Pin bookings"
+msgstr ""
+
+#: includes/class-dipn-privacy.php
+msgid "Status"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Monday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Tuesday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Wednesday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Thursday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Friday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Saturday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sunday"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Dark Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Glass Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Grain Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Soft Mist"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Fine Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Light Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Heavy Frost"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Custom (use the settings below)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Accept bookings"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Switch off to pause bookings. Visitors will see the \"paused\" message instead."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Host name"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Used in emails and the calendar invite."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Host picture"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Shown in the top left of the window. If empty, the first letter of the host name is shown."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Duration text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "{minutes} min"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "{minutes} is replaced with the meeting length from the Availability tab."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Video call"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "For example \"Google Meet\", \"Zoom\" or \"Phone call\"."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Paste a link (Google Meet, Zoom, Teams...) or a whole invite with the meeting ID, passcode and dial-in numbers. The link becomes the Join button and all of the text is shown in the emails. Used as {meeting_link} and {meeting_details}."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Button text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Book a meeting"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Used by the [diary_pin] shortcode."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Open automatically for this link ending"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "A link ending in #schedule opens the window. Any link to #book-a-meeting, or any element with the attribute data-dipn-open, opens it too."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Heading"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Choose a time 🕟"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "This is a short, friendly introduction call.\n\nWe'd like to hear what you're working on and where you might need help.\n\nPick a time that suits you and we'll take it from there."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Times column heading"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Select time"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Next button"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Loading text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Loading available times…"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "No times on the chosen day"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "No times available on this day."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "No availability this month"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "No availability this month. Try the next month."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Time zone note"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Times are shown in your time zone: {timezone}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "{timezone} is replaced with the visitor's time zone."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Almost there"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "The call is relaxed and informal, and there is nothing to prepare.\n\nEnter your details and we'll send you a confirmation with the meeting link. Want a colleague to join as well? Add their email below."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Summary box title"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your meeting"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"Change time\" link"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Change time"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Book button"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Book meeting"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Text while booking"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Booking…"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "You're booked 🎉"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "We've sent a confirmation to {email}.\n\nWe look forward to speaking with you."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "You can use {name}, {email}, {date} and {time}."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"When\" label"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"Join link\" label"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"Add to calendar\" label"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Add to calendar"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Google Calendar button"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Google Calendar"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Download button"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Close button"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Close icon label (for screen readers)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Bookings paused"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Online booking is paused at the moment. Please get in touch by email instead."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Something went wrong"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sorry, something went wrong. Please try again in a moment."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Time just taken"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sorry, that time has just been taken. Please choose another."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Required field empty"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Invalid email"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Consent not ticked"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Please tick the box to continue."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Too many attempts"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your name"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Work email"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "you@company.com"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Phone number"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "What would you like to talk about?"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "I agree to the {link}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Show this field"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Required"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Label"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Placeholder"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Link address"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Link text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "privacy policy"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Replaces {link} in the label."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Allow adding colleagues"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Colleagues receive the confirmation email and the calendar invite."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"Add colleague\" link"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Add colleague"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Colleague email placeholder"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Colleague's email"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "\"Remove\" label"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Most colleagues"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "morning on"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "afternoon on"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Start times every"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "How often a new start time is offered, for example every 30 minutes."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Gap between meetings (minutes)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Minimum notice (hours)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "People cannot book a time sooner than this."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Book up to (days ahead)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Most meetings per day"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "0 means no limit."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your time zone"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Opening hours above are in this time zone. Visitors see times in their own time zone."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Calendar week starts on"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Time format"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Automatic (visitor's device)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "12 hour (9:30 AM)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "24 hour (09:30)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "One per line: a date (2026-12-25) or a range (2026-12-24 to 2027-01-02). Bank holidays, holidays, anything you want to close."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "From name"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "From email"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Use an address on your own domain so emails are not marked as spam."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Attach a calendar file (.ics)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Email style"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Designed (HTML with a plain-text fallback)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Plain text only"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Top of the email shows"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Logo"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Logo and text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "If you pick the logo but have none, the text is shown instead."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Shown at the top of every email. Leave empty to use your site logo, or your site name if there is none. SVG logos are converted to a PNG for you, automatically."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Logo height (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Header text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Shown when the top of the email is set to Text or Logo and text. {site_name} is your site name."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Footer text"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sent by {site_name}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Small print at the bottom of every email. The accent colour on the Design tab is used for the buttons and links."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Send a confirmation to the visitor"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Heading inside the email"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your meeting is confirmed"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Subject"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your meeting with {host_name} is confirmed"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Hi {name},\n\nThanks for booking a meeting with {host_name}. Your time is confirmed and the details are below.\n\nNeed to talk before then? Just reply to this email.\n\nSpeak soon,\n{host_name}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "The meeting details, join button and calendar buttons are added automatically underneath. Available tokens: "
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Send a notification to you"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Send to"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Separate several addresses with commas."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "New meeting booked"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "New meeting: {name}, {date_host} at {time_host}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "{name} has booked a meeting with you.\n\nTheir details and the time are below. Reply to this email to answer them directly."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "The visitor's details are added automatically underneath."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Send a reminder to the visitor"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sent automatically before the meeting. Meetings booked too late for the reminder to make sense are skipped."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "When to send it"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "On the morning of the meeting"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "A set number of hours before"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Morning reminder time"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Used when it is sent on the morning of the meeting, in your time zone."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Hours before"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Used when it is sent a set number of hours before."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Also remind you"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Sends a reminder to the notification address of the calendar too."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Reminder: your meeting on {date_guest} at {time_guest}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "A quick reminder"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Hi {name},\n\nJust a reminder that your meeting with {host_name} is coming up. Everything you need is below.\n\nSee you soon,\n{host_name}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "The meeting details and join button are added automatically underneath. If you add a meeting link to a booking yourself, that link is used."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Allow emailing the visitor when you update a booking"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "When you change the time or the meeting link of a booking you can tick a box to send this email."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your meeting has been updated: {date_guest} at {time_guest}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Your meeting has been updated"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Hi {name},\n\nWe have updated your meeting. Please use the new details below.\n\nSee you soon,\n{host_name}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Tell the visitor when a meeting is cancelled"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Tell you when a visitor cancels"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Meeting cancelled"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Meeting cancelled: {date_guest} at {time_guest}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Hi {name},\n\nThe meeting on {date_guest} at {time_guest} ({timezone_guest}) has been cancelled.\n\nYou are welcome to book another time whenever suits you.\n\n{host_name}"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Blur (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Colour boost (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Brightness (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Glass tint"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Tint strength (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Edge highlight (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Frost grain (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Text colour"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "White text (for dark glass)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Dark text (for light glass)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Accent colour"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Buttons and the selected day and time."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Text on accent colour"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Page dimming colour"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Page dimming strength (%)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Page blur behind the window (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Window corner radius (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Day and time corner radius (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Button corner radius (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Window width (px)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Font"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Use the site font"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "System font"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Shortcode button style"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Solid (accent colour)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Outline"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "When to load the booking window"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Fast: load it only when someone opens it (recommended)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Load on every page"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Only on pages that contain the shortcode"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Fast mode adds only a tiny script to each page and fetches the rest when a visitor clicks a button or a #schedule link. \"Only on pages that contain the shortcode\" will not open from a link on other pages."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Most bookings per visitor per hour"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Most bookings per hour, whole site"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "A safety net against floods of fake bookings."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Where to read the visitor address from"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Standard (most sites)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Cloudflare (CF-Connecting-IP)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Proxy or load balancer (X-Forwarded-For)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Nginx proxy (X-Real-IP)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "If your site is behind Cloudflare or another proxy, choose it here. Otherwise every visitor looks like the same person and the limits above would block everyone. Only pick a proxy you really use, because these headers can be faked on sites without one."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Fastest a person can book (seconds)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Counted from when the window opens. A simple check against bots that fill the form instantly."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Delete bookings after (days)"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Automatically removes bookings (names, emails, messages) this many days after the meeting. 0 keeps them until you delete them. Many privacy laws expect you to keep personal data only as long as you need it."
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Delete all data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-dipn-settings.php
+msgid "Removes settings and every booking. Leave off to keep your bookings."
+msgstr ""
+
+#: diary-pin-meeting-scheduler.php
+msgid "Settings"
+msgstr ""
+
+#: diary-pin-meeting-scheduler.php
+msgid "Support"
+msgstr ""
